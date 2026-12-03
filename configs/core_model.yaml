@@ -1,0 +1,9 @@
+method: CAFS
+candidate_stride: 2
+budgets: [16, 20, 24, 28]
+maximum_transition_gap: 3
+
+scheduler:
+  hidden_dimensions: [256, 128, 64]
+  dropout: 0.12
+  decision_score: budget_adaptive
