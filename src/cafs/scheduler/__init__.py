@@ -1,4 +1,4 @@
-"""Scheduler model interfaces included in the anonymous core snapshot."""
+"""Scheduler model interfaces for CAFS."""
 
 from .model import (
     AdvantageMLP,

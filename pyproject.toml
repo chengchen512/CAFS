@@ -3,9 +3,9 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "cafs-anonymous-core"
+name = "cafs-core"
 version = "0.1.0"
-description = "Anonymous core implementation of the CAFS method."
+description = "Core implementation of the CAFS method."
 requires-python = ">=3.10"
 dependencies = [
   "numpy>=1.24",

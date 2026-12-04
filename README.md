@@ -1,6 +1,6 @@
-# CAFS: Anonymous Core Implementation
+# CAFS
 
-This archive is an anonymized source snapshot accompanying a paper under double-blind review. It exposes the core method components needed to inspect the algorithmic design:
+This repository provides the core implementation for the AAAI 2027 paper *CAFS: Counterfactual Anchor Frame Scheduling for Budget-Constrained Event-Frame Reconstruction*.
 
 - causal state-feature construction;
 - counterfactual value and exact-budget oracle computations;
@@ -30,6 +30,8 @@ python -m pip install -e .
 - `cafs.scheduler.model`: scheduler architecture, checkpoint runtime, and budget-adaptive dispatch.
 - `cafs.types`: data contracts used by the released modules.
 
-## Anonymous-review notice
+## Supplementary materials
 
-No author names, affiliations, e-mail addresses, machine-specific locations, server addresses, dataset locations, or repository history are included. This snapshot is provided solely for anonymous scholarly review. See `NOTICE.md` for use restrictions and `MANIFEST.md` for the disclosure boundary.
+[Download the camera-ready supplementary materials (PDF)](CAFS_AAAI2027_Supplementary_Materials.pdf).
+
+See the [release manifest](MANIFEST.md) for the scope of the release and the [copyright notice](NOTICE.md) for usage terms.
