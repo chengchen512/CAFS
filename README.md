@@ -1,6 +1,8 @@
-# CAFS
+# CAFS: Counterfactual Anchor Frame Scheduling for Budget-Constrained Event-Frame Reconstruction
 
-This repository provides the core implementation for the AAAI 2027 paper *CAFS: Counterfactual Anchor Frame Scheduling for Budget-Constrained Event-Frame Reconstruction*.
+Wentao Wu, Qingchuan Li, Cheng Chen, Peng Guo
+
+This repository provides the core implementation for the AAAI 2027 paper.
 
 - causal state-feature construction;
 - counterfactual value and exact-budget oracle computations;
